@@ -193,7 +193,7 @@ summary{cursor:pointer;color:var(--c7);font-weight:600;font-size:14px}
 .foot .btn{min-width:110px}
 .foot .btn.p{min-width:300px;padding:13px 22px;font-size:16px}
 .copy{font-size:12.5px;color:var(--faint);margin:40px 0 20px;max-width:540px}
-.disc{font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);margin:48px 0 24px;padding-top:14px;max-width:760px}.disc b{display:block;font-weight:600;margin-bottom:4px;color:var(--text)}.disc p{margin:0 0 6px}@media print{.disc{margin-top:24px}}
+.legal{font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);margin:48px 0 24px;padding-top:14px;max-width:760px}.legal b{display:block;font-weight:600;margin-bottom:4px;color:var(--text)}.legal p{margin:0 0 6px}@media print{.legal{margin-top:24px}}
 .printonly{display:none}
 @media (max-width:900px){
   .cols,.wcols{grid-template-columns:1fr;gap:30px}
@@ -204,6 +204,48 @@ summary{cursor:pointer;color:var(--c7);font-weight:600;font-size:14px}
   h1{font-size:28px}
   #eyeR{display:none}
 }
+
+.teach{margin-left:10px;border:1px solid var(--k)!important;border-radius:999px;padding:4px 14px!important;color:var(--k)!important;font-size:14px;flex:0 0 auto!important}
+.teach.on{background:var(--k);color:#fff!important}
+.support{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:16px 0 4px}
+.support button{border:1px solid var(--rule);border-radius:999px;padding:3px 12px;font-size:14px;color:var(--muted)}
+.support button.on{background:var(--c7);border-color:var(--c7);color:#fff}
+.support .sdesc{flex-basis:100%;margin-top:2px}
+.clockrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0 8px;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+.clock{font-size:22px;font-weight:600;font-variant-numeric:tabular-nums}
+.clock.over{color:var(--m7)}
+.exambox{width:100%;min-height:520px;margin-top:8px;padding:14px;border:1px solid var(--rule);border-radius:6px;background:#fff;font:inherit;line-height:1.6;resize:vertical}
+.supportline{font-size:14px;color:var(--muted);margin:6px 0 10px}
+.overt{color:var(--m7);font-weight:600}
+.tptable{width:100%;border-collapse:collapse;margin-top:18px;font-size:15px}
+.tptable th,.tptable td{border-bottom:1px solid var(--rule);padding:10px 8px;text-align:left;vertical-align:top}
+.btn.sm{padding:4px 10px;font-size:13px;margin:2px 0}
+.tpbar{display:flex;gap:10px;margin:26px 0 14px}
+.printpage{background:#fff;color:#000;max-width:800px;margin:0 auto 20px;padding:36px 40px;box-shadow:var(--shadow);font-size:14px;line-height:1.5}
+.pbrand{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.06em;text-transform:uppercase;border-bottom:3px double #000;padding-bottom:4px;margin-bottom:10px}
+.ph1{font-size:24px;margin:4px 0}
+.pmeta{font-size:12px;color:#333;margin-bottom:10px}
+.pname{width:100%;border-collapse:collapse;margin-bottom:12px}.pname td{border:1px solid #000;padding:8px;height:34px}.pname td:nth-child(odd){width:12%;font-weight:600;background:#eee}
+.pcase p{margin:0 0 8px}
+.pex{border:1px solid #000;padding:8px 10px;margin:10px 0;break-inside:avoid}
+.pex .pt{font-size:12px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:5px}
+.pex table{width:100%;border-collapse:collapse;font-size:13px}.pex td{border-top:1px solid #999;padding:3px 4px}.pex td:last-child{text-align:right;font-weight:600}
+.pbar{display:grid;grid-template-columns:42% 1fr 44px;gap:8px;align-items:center;font-size:13px;margin:4px 0}
+.ptrack{height:13px;border:1px solid #000;display:block}.pfill{display:block;height:100%;background:#000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pq{border:1.5px solid #000;padding:8px 10px;margin:14px 0 8px;break-before:page}
+.pq.pqa{break-before:auto}
+.pk{font-size:11px;text-transform:uppercase;letter-spacing:.06em}.pqt{font-size:16px;font-weight:600;margin-top:2px}
+.pplan{font-size:12px;color:#333}
+.plines div{border-bottom:1px solid #777;height:8.6mm}
+.pgrid{width:100%;border-collapse:collapse;font-size:12.5px;margin:4px 0 8px}.pgrid td,.pgrid th{border:1px solid #000;padding:4px 6px;text-align:left;vertical-align:top}.pgrid th{background:#eee}
+.psrc{font-size:11px;color:#333}
+.ptag{font-family:Arial,sans-serif;font-size:9px;font-weight:700;border:1px solid #000;border-radius:2px;padding:0 2px;margin-right:2px;vertical-align:1px}
+.p-k{font-weight:600}.p-a{text-decoration:underline}.p-e{font-style:italic}
+.pph{font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
+.pmodel{margin:0 0 8px}
+.pmist{padding-left:20px}.pmist li{margin-bottom:8px}
+.printpage h3{font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:14px 0 4px}
+
 @media print{
   body{background:#fff;padding:0}
   header,.foot,.halftone,.noprint,.cmykbar{display:none!important}
@@ -211,6 +253,12 @@ summary{cursor:pointer;color:var(--c7);font-weight:600;font-size:14px}
   .cols{display:block;padding-top:0}
   .card,.qbox{background:#fff}
   .model .t-k,.model .t-a,.model .t-n,.model .t-e{background:none;box-shadow:none}
+  @page{size:A4;margin:14mm}
+  body.tpmode main .wrap>*:not(.printpage){display:none!important}
+  body.tpmode .printpage{box-shadow:none;padding:0;max-width:none;margin:0}
+  .printpage .t-k,.printpage .t-a,.printpage .t-n,.printpage .t-e{background:none!important;box-shadow:none!important}
+  .pq{break-before:page}
+  .pq.pqa{break-before:auto}
 }
 </style>
 </head>
@@ -366,10 +414,10 @@ const DATA = {
       command: "Evaluate or Advise",
       commandMeaning: "Evaluate: judge or calculate the quality, importance, amount, or value of something. Advise: write down a suggested course of action in a given situation",
       where: [
-        ["Paper 4", "Question 1", "about 37 minutes"],
-        ["Paper 4", "Question 2", "about 37 minutes"]
+        ["Paper 4", "Question 1", "about 30 minutes"],
+        ["Paper 4", "Question 2", "about 30 minutes"]
       ],
-      timeNote: "Paper 4 is 75 minutes for two 20 mark essays, so split the time evenly. The June 2025 report found candidates who overran on Question 1 left Question 2 as an outline.",
+      timeNote: "Paper 4 is 75 minutes for two 20 mark essays. At the pace the June 2025 Paper 3 report recommends, about 1.5 minutes per mark, each essay takes about 30 minutes, leaving about 15 minutes to read the case. The June 2025 Paper 4 report found candidates who overran on Question 1 left Question 2 as an outline.",
       grid: [
         { ao: "AO1", name: "Knowledge", marks: 3, how: "1 mark for knowledge of the key term, plus up to 2 for developing it. No knowledge means no other marks." },
         { ao: "AO2", name: "Application", marks: 2, how: "Case information linked to your knowledge, analysis or evaluation. Copied case material earns nothing." },
@@ -1102,19 +1150,24 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const META = DATA.meta;
 const ORDER = META.modeOrder;
 const STORE = META.store;
-let S = { mode: ORDER[0], step: "rules", caseId: null, ans: {}, ticks: {}, revealed: {}, name: "", hideCase: false };
+let S = { mode: ORDER[0], step: "rules", caseId: null, ans: {}, ticks: {}, revealed: {}, name: "", hideCase: false, support: "practice", exam: {}, tp: null };
 try { const saved = JSON.parse(localStorage.getItem(STORE) || "null"); if (saved) S = Object.assign(S, saved, { step: saved.step || "rules" }); } catch (e) {}
 if (!DATA.modes[S.mode]) S.mode = ORDER[0];
+const FULL = META.edition === "full";
+if (!FULL || !["practice", "fewer", "exam"].includes(S.support)) S.support = "practice";
+if (!S.exam) S.exam = {};
+if ((S.step === "tprint" && !S.tp) || (!FULL && (S.step === "teacher" || S.step === "tprint"))) S.step = "rules";
 if (S.caseId && !DATA.cases.some(c => c.id === S.caseId)) { S.caseId = null; if (S.step === "write" || S.step === "mark") S.step = "cases"; }
 function save() { try { localStorage.setItem(STORE, JSON.stringify(S)); } catch (e) {} }
 
 const M = () => DATA.modes[S.mode];
 const C = id => DATA.cases.find(c => c.id === (id || S.caseId));
 const Q = (c) => (c || C()).q[S.mode];
-const akey = () => S.mode + ":" + S.caseId;
+const akey = () => S.mode + ":" + S.caseId + (S.support !== "practice" ? ":" + S.support : "");
+const SUPPORT = { practice: "Practice", fewer: "Fewer supports", exam: "Exam conditions" };
 const warmCase = () => DATA.warm[S.mode].caseId;
 const boxLabels = (c) => S.mode === "8" ? Q(c).boxes : M().shape;
-function answers() { const k = akey(); if (!S.ans[k]) S.ans[k] = Array(M().shape.length).fill(""); return S.ans[k]; }
+function answers() { const k = akey(); if (!S.ans[k]) S.ans[k] = Array(S.support === "exam" ? 1 : M().shape.length).fill(""); return S.ans[k]; }
 const termName = t => t[2] || t[0];
 
 // ---------- detection ----------
@@ -1137,8 +1190,8 @@ function box8(text, i, c, q, other) {
   const defOpen = i === 0 && /\b(is|are|means|refers to)\s+(the|a|an|when|where|how)\b/i.test(first) && !/advantage|disadvantage|benefit|problem|drawback|way|method|reason|factor|difficult|cost|limitation|barrier|source|diseconom|impact/i.test(first);
   return { w, k: k && !dup, dup, ctx, a: ctx.length > 0, links, impact, dev: links >= 2 && impact, lim: links >= 1, however: HOWEVER.test(text), concl: CONCL.test(text), defOpen };
 }
-function mark8(c) {
-  const q = Q(c), a = S.ans[S.mode + ":" + c.id] || ["", ""];
+function mark8(c, arr) {
+  const q = Q(c), a = arr || S.ans[S.mode + ":" + c.id] || ["", ""];
   const b = [box8(a[0] || "", 0, c, q), box8(a[1] || "", 1, c, q, a[0] || "")];
   const AO1 = b.filter(x => x.k).length;
   const AO2 = b.filter(x => x.k && x.a).length;
@@ -1158,8 +1211,8 @@ function mark8(c) {
   return { AO: [["AO1 Knowledge", AO1, 2], ["AO2 Application", AO2, 2], ["AO3 Analysis", AO3, 4]], total, max: 8, checks };
 }
 
-function mark12(c) {
-  const q = Q(c), a = S.ans[S.mode + ":" + c.id] || ["", "", "", ""];
+function mark12(c, arr) {
+  const q = Q(c), a = arr || S.ans[S.mode + ":" + c.id] || ["", "", "", ""];
   const [d, g, h, j] = a.map(x => x || "");
   const all = a.join(" ");
   const tHit = q.terms.map(([nm, re]) => new RegExp(nm, "i").test(d) && new RegExp(re, "i").test(d));
@@ -1210,8 +1263,8 @@ function element20(t, c) {
   const ctx = ctxHits(t, c);
   return { w: words(t), links, dev, counter, lim: links >= 1, ctx, a: ctx.length > 0 };
 }
-function mark20(c) {
-  const q = Q(c), a = S.ans[S.mode + ":" + c.id] || ["", "", "", ""];
+function mark20(c, arr) {
+  const q = Q(c), a = arr || S.ans[S.mode + ":" + c.id] || ["", "", "", ""];
   const [d, e1, e2, j] = a.map(x => x || "");
   const tHit = q.terms.map(([nm, re]) => new RegExp(nm, "i").test(d) && new RegExp(re, "i").test(d));
   const named = q.terms.some(([nm, re]) => { const all = a.join(" "); return new RegExp(nm, "i").test(all) && new RegExp(re, "i").test(all); });
@@ -1253,7 +1306,166 @@ function mark20(c) {
   ];
   return { AO: [["AO1 Knowledge", AO1, 3], ["AO2 Application", AO2, 2], ["AO3 Analysis", AO3, 8], ["AO4 Evaluation", AO4, 7]], total, max: 20, checks, gated };
 }
-const markIt = c => S.mode === "8" ? mark8(c) : S.mode === "12" ? mark12(c) : mark20(c);
+const markIt = (c, a) => S.mode === "8" ? mark8(c, a) : S.mode === "12" ? mark12(c, a) : mark20(c, a);
+
+// ---------- exam conditions: one box, mapped to paragraph jobs ----------
+const CONTRAST = /\b(however|on the other hand|nevertheless|whereas|although|but|in contrast|conversely|despite)\b/i;
+function splitParas(t) { return (t || "").split(/\n\s*\n/).map(x => x.trim()).filter(Boolean); }
+function examMap(text) {
+  const p = splitParas(text), n = p.length, notes = [];
+  if (S.mode === "8") {
+    if (n === 0) notes.push("No paragraphs yet. Write two, with a blank line between them.");
+    else if (n === 1) notes.push("Only one paragraph found, so only one point can be credited. Leave a blank line between your two points.");
+    if (n > 2) notes.push((n === 3 ? "Paragraph 3 earns" : "Paragraphs 3 to " + n + " earn") + " nothing: Analyse rewards your best two points only. That was wasted writing time.");
+    return { boxes: [p[0] || "", p[1] || ""], notes, labels: ["Paragraph 1: point 1", "Paragraph 2: point 2"], n };
+  }
+  const shape = M().shape;
+  if (n === 0) { notes.push("No paragraphs yet. Leave a blank line between paragraphs."); return { boxes: ["", "", "", ""], notes, labels: shape, n }; }
+  const first = p[0], last = n > 1 ? p[n - 1] : "", mid = p.slice(1, Math.max(1, n - 1));
+  let boxes;
+  if (S.mode === "12") {
+    let wi = -1; mid.forEach((x, i) => { if (CONTRAST.test(x)) wi = i; });
+    const weigh = wi >= 0 ? mid[wi] : "", argue = mid.filter((_, i) => i !== wi).join("\n\n");
+    boxes = [first, argue, weigh, last];
+    if (n < 4) {
+      const miss = [];
+      if (!argue) miss.push("Argue (an argument chained to a consequence)");
+      if (!weigh) miss.push("Weigh (the other side, starting with “However”)");
+      if (!last) miss.push("Judge (a final paragraph that answers the question)");
+      notes.push("Only " + n + " paragraph" + (n > 1 ? "s" : "") + " found. Missing: " + (miss.join("; ") || "one of the four jobs") + ".");
+    } else if (wi < 0) notes.push("No middle paragraph weighs the other side. Start one with “However”.");
+    if (n > 4) notes.push("More than four paragraphs: the extra middle paragraphs were read as part of your argument.");
+  } else {
+    const h = Math.ceil(mid.length / 2);
+    const e1 = mid.slice(0, h).join("\n\n"), e2 = mid.slice(h).join("\n\n");
+    boxes = [first, e1, e2, last];
+    if (n < 4) {
+      const miss = [];
+      if (!e1) miss.push("Element 1"); if (!e2) miss.push("Element 2"); if (!last) miss.push("Judge");
+      notes.push("Only " + n + " paragraph" + (n > 1 ? "s" : "") + " found. Missing: " + miss.join(", ") + ".");
+    }
+    if (n > 4) notes.push("More than four paragraphs: the middle ones were split into two strategic elements.");
+  }
+  return { boxes, notes, labels: shape, n };
+}
+const isAL = () => /A Level Business/.test(META.course) && !/AS Level Business/.test(META.course);
+function examMinutes(c) {
+  if (isAL()) return S.mode === "20" ? 30 : S.mode === "12" ? 18 : 12;
+  return isP1(c) ? (S.mode === "12" ? 22 : 15) : (S.mode === "12" ? 18 : 12);
+}
+const paperName = c => isAL() ? (S.mode === "20" ? "Paper 4" : "Paper 3") : (isP1(c) ? "Paper 1" : "Paper 2");
+function fmt(ms) { const s = Math.max(0, Math.round(ms / 1000)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+function examState() { const k = akey(); if (!S.exam[k]) S.exam[k] = { start: null, end: null }; return S.exam[k]; }
+function currentBoxes() { return S.support === "exam" ? examMap(answers()[0]).boxes : answers(); }
+let TICK = null;
+function clockText(c) {
+  const e = examState(), lim = examMinutes(c) * 60000;
+  if (!e.start) return { t: "Clock starts when you begin typing · " + examMinutes(c) + " minutes", over: false };
+  const used = (e.end || Date.now()) - e.start;
+  if (e.end) return { t: "Finished in " + fmt(used) + (used > lim ? " · " + fmt(used - lim) + " over time" : ""), over: used > lim };
+  return used <= lim ? { t: fmt(lim - used) + " left of " + examMinutes(c) + " minutes", over: false } : { t: "Time is up · " + fmt(used - lim) + " over time", over: true };
+}
+function tickClock() { const el = $("#clock"); if (!el || S.step !== "write" || S.support !== "exam") return; const ct = clockText(C()); el.textContent = ct.t; el.classList.toggle("over", ct.over); }
+function supportBar() {
+  if (!FULL) return "";
+  return `<div class="support noprint" role="group" aria-label="Support level"><span class="small">Support level:</span>${Object.entries(SUPPORT).map(([k, v]) => `<button class="${S.support === k ? "on" : ""}" data-support="${k}" aria-pressed="${S.support === k}">${v}</button>`).join("")}<span class="small sdesc">${S.support === "practice" ? "Prompts, starters, live checks and examples." : S.support === "fewer" ? "Live checks only: no starters, criteria or examples." : "One answer box, a timer and no help, as in the exam. Drafts are saved separately for each level."}</span></div>`;
+}
+function vExam() {
+  const m = M(), c = C(), q = Q(c), a = answers(), ct = clockText(c), mp = examMap(a[0]);
+  return `<div class="wcols">
+    <aside class="side">${caseCard(c, { toggle: true })}</aside>
+    <section>
+      <div class="qbox"><div class="kicker" style="margin-bottom:6px">${esc(paperName(c))} style · exam conditions${q.kind ? " · " + esc(q.kind) : ""}</div><div class="q">${esc(q.text)} <span>[${S.mode} marks]</span></div></div>
+      ${supportBar()}
+      <div class="clockrow"><span id="clock" class="clock ${ct.over ? "over" : ""}" aria-live="off">${esc(ct.t)}</span><button class="btn noprint" data-act="resetclock">Restart this attempt</button></div>
+      <p class="small">Write your whole answer in one box. Leave a blank line between paragraphs: that is how the paragraphs are matched to the marking. When time is up you can keep writing; the overtime is recorded.</p>
+      <textarea class="exambox" data-exam="1" aria-label="Your answer" placeholder="Write your answer here…">${esc(a[0] || "")}</textarea>
+      <div class="small" id="pcount">${mp.n} paragraph${mp.n === 1 ? "" : "s"} · ${words(a[0] || "")} words</div>
+    </section></div>`;
+}
+
+// ---------- teacher pack ----------
+const LEGAL = ["CriteriaHub is an independent resource. It is not affiliated with, endorsed by or approved by Cambridge University Press & Assessment or Cambridge International Education. Cambridge International AS & A Level Business (9609) is named only to identify the syllabus these materials support.", "All businesses, people and figures in the case studies are fictional. Any resemblance to real organisations or people is coincidental.", "Marks and feedback are estimates to support learning. They are not official marks, and the model answers show one way to reach the top band, not the only way. These are not Cambridge mark schemes. The teacher’s judgement is final.", "References to examiner reports and mark schemes summarise their guidance in our own words. Read the original documents for the full detail.", "© 2026 CriteriaHub. Written by Kaz, The Criteria Teacher. All rights reserved. Do not resell, republish or upload these materials elsewhere without permission."];
+const TP_LINES = { "8": 27, "12": 44, "20": 57 };
+const LAB = { k: "K", a: "A", n: "An", e: "E" };
+function annotatePrint(s) { return esc(s).replace(/\[\[([kane])\|([\s\S]*?)\]\]/g, (m, t, x) => `<span class="ptag">${LAB[t]}</span><span class="t-${t} p-${t}">${x}</span>`); }
+function exhibitsPrint(c) {
+  return c.exhibits.map((e, n) => `<div class="pex"><div class="pt"><b>Exhibit ${n + 1}</b> · ${esc(e.title)}</div>${e.type === "table"
+    ? `<table>${e.rows.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</table>`
+    : e.rows.map(r => `<div class="pbar"><span>${esc(r[0])}</span><span class="ptrack"><span class="pfill" style="width:${r[1]}%"></span></span><b>${r[1]}%</b></div>`).join("")}</div>`).join("");
+}
+function vTeacher() {
+  const modes = ORDER;
+  return `<div style="padding-top:34px;position:relative;z-index:1">
+    <div class="kicker">For teachers · teacher pack</div>
+    <h2>Printable lesson sheets and answer pages.</h2>
+    <p class="lead">For every case and question type: an A4 lesson sheet (case, exhibits, question and ruled lines) and a teacher answer page (labelled model answer, mark grid and common mistakes from the examiner reports). Each page prints in black and white.</p>
+    <table class="tptable"><tr><th>Case</th>${modes.map(k => `<th>${DATA.modes[k].short}</th>`).join("")}</tr>
+    ${DATA.cases.map(c => `<tr><td><b>${c.num} ${esc(c.name)}</b><div class="small">${esc(c.topic)}</div></td>${modes.map(k => c.q[k] ? `<td><button class="btn sm" data-tp="${c.id}|${k}|sheet">Lesson sheet</button> <button class="btn sm" data-tp="${c.id}|${k}|ans">Answer page</button></td>` : "<td></td>").join("")}</tr>`).join("")}
+    </table>
+  </div>`;
+}
+function vTPrint() {
+  const [cid, k, kind] = S.tp.split("|"), c = C(cid), q = c.q[k], m = DATA.modes[k];
+  const old = S.mode; S.mode = k; const paper = paperName(c), mins = examMinutes(c); S.mode = old;
+  const labels = k === "8" ? q.boxes : m.shape;
+  const head = `<div class="pbrand"><span>CriteriaHub | ${esc(META.title)} · case ${c.num}</span><span>Kaz, The Criteria Teacher</span></div>`;
+  let body;
+  if (kind === "sheet") {
+    body = `${head}<h2 class="ph1">${c.num} ${esc(c.name)}</h2>
+      <div class="pmeta">${esc(META.course)} · ${esc(c.style)} · ${esc(c.topic)}</div>
+      <table class="pname"><tr><td>Name</td><td></td><td>Mark</td><td>&nbsp;&nbsp;&nbsp;&nbsp;/ ${k}</td></tr></table>
+      ${isP1(c) ? `<p class="pnote">Paper 1 essays have no case study. Use what you know about this kind of business; the context bank is a reminder of the detail that counts as application.</p>` : ""}
+      <div class="pcase">${c.paras.map(p => `<p>${esc(p)}</p>`).join("")}${exhibitsPrint(c)}</div>
+      <div class="pq"><div class="pk">${q.kind ? esc(q.kind) + " · " : ""}${paper} style · suggested time about ${mins} minutes</div><div class="pqt">${esc(q.text)} [${k} marks]</div></div>
+      <p class="pplan">Plan: ${labels.length} paragraphs: ${labels.map(esc).join(" · ")}. Leave a blank line between paragraphs.</p>
+      <div class="plines">${"<div></div>".repeat(TP_LINES[k])}</div>
+      <p class="psrc" style="margin-top:8px">© 2026 CriteriaHub · Kaz, The Criteria Teacher · All rights reserved. Independent resource, not affiliated with or endorsed by Cambridge University Press &amp; Assessment. All case study businesses are fictional.</p>`;
+  } else {
+    const mist = (DATA.mistakes && DATA.mistakes[k]) || [];
+    body = `${head}<h2 class="ph1">${c.num} ${esc(c.name)}: teacher answer page</h2>
+      <div class="pmeta">${esc(META.course)} · ${paper} style · about ${mins} minutes · Teacher copy</div>
+      <div class="pq pqa"><div class="pqt">${q.kind ? esc(q.kind) + ": " : ""}${esc(q.text)} [${k} marks]</div></div>
+      <h3>Mark grid</h3><table class="pgrid"><tr><th>AO</th><th>Marks</th><th>How they are earned</th></tr>${m.grid.map(g => `<tr><td>${esc(g.ao + " " + g.name)}</td><td>${g.marks}</td><td>${esc(g.how)}</td></tr>`).join("")}</table>
+      <table class="pgrid"><tr><th>${esc(m.levelsTitle || (k === "8" ? "Analysis levels" : "Evaluation levels"))}</th><th>Descriptor</th></tr>${m.levels.map(l => `<tr><td>${esc(l[0])}</td><td>${esc(l[1])}</td></tr>`).join("")}</table>
+      <p class="psrc">Source: ${esc(srcs(m.gridSource || ["MS12", "MS22"]))}.</p>
+      <h3>Top band model answer</h3>
+      <p class="psrc">Labels: <span class="ptag">K</span> knowledge (bold) · <span class="ptag">A</span> application (underlined) · <span class="ptag">An</span> analysis${k === "8" ? "" : " · <span class=\"ptag\">E</span> evaluation (italic)"}</p>
+      ${q.model.map((p, i) => `<div class="pph">${esc(labels[i])}</div><p class="pmodel">${annotatePrint(p)}</p>`).join("")}
+      <h3>Common mistakes on this type of question</h3>
+      <ol class="pmist">${mist.map(x => `<li><b>${esc(x.t)}</b> ${esc(x.d)}<div class="psrc">Source: ${esc(srcs(x.s))}</div></li>`).join("")}</ol>
+      <h3>About this resource</h3>${LEGAL.map(t => `<p class="psrc">${esc(t)}</p>`).join("")}`;
+  }
+  return `<div class="tpbar noprint"><button class="btn" data-act="teacher">Back to the teacher pack</button><button class="btn p" data-act="print">Print or save as PDF</button></div><article class="printpage">${body}</article>`;
+}
+
+// ---------- download my answer ----------
+function safeName(s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Za-z0-9 _]/g, " ").replace(/\s+/g, " ").trim(); }
+function downloadAnswer() {
+  const c = C(), q = Q(c), boxes = currentBoxes(), r = markIt(c, boxes);
+  const exam = S.support === "exam", e = examState(), lim = examMinutes(c) * 60000;
+  const mp = exam ? examMap(answers()[0]) : null;
+  const labels = exam ? mp.labels : boxLabels(c);
+  const paras = exam ? splitParas(answers()[0]) : boxes;
+  const taken = exam && e.start ? ((e.end || Date.now()) - e.start) : null;
+  const date = new Date().toLocaleDateString("en-GB");
+  const name = S.name || "Student";
+  const h = `<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(name)} · ${esc(c.name)} · ${S.mode} marks</title>
+<style>body{font-family:Georgia,serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.5;color:#201e1d}h1{font-size:22px;margin:0 0 4px}table{border-collapse:collapse;width:100%;margin:10px 0}td{border:1px solid #bbb;padding:5px 8px;vertical-align:top}td:first-child{width:32%;font-weight:600;background:#f3f2f2}.p{margin:0 0 12px}.l{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:#605d5d}.ok{color:#2e7d4f}.no{color:#aa0b56}small{color:#605d5d}</style></head><body>
+<h1>${esc(META.title)}: my answer</h1><small>${esc(META.course)}</small>
+<table><tr><td>Name</td><td>${esc(name)}</td></tr><tr><td>Date</td><td>${date}</td></tr><tr><td>Case</td><td>${c.num} ${esc(c.name)}</td></tr><tr><td>Question</td><td>${esc(q.text)} [${S.mode} marks]</td></tr><tr><td>Support level</td><td>${SUPPORT[S.support]}</td></tr><tr><td>Time taken</td><td>${taken === null ? "Not timed" : fmt(taken) + " (suggested about " + examMinutes(c) + " minutes" + (taken > lim ? "; " + fmt(taken - lim) + " over time" : "") + ")"}</td></tr><tr><td>Estimated mark</td><td>${r.total} / ${r.max} (${r.AO.map(x => x[0] + " " + x[1] + "/" + x[2]).join(", ")})</td></tr></table>
+<h2>My answer</h2>${paras.map((t, i) => `<div class="l">${esc(exam ? "Paragraph " + (i + 1) : labels[i])}</div><p class="p">${esc(t || "(empty)")}</p>`).join("")}
+${mp && mp.notes.length ? `<h2>Paragraph check</h2>${mp.notes.map(n => `<p class="p">${esc(n)}</p>`).join("")}` : ""}
+<h2>Feedback checklist</h2>${r.checks.map(k => `<p class="p"><b class="${k.ok ? "ok" : "no"}">${k.ok ? "✓" : "✗"} ${esc(k.lb)}.</b> ${esc(k.wy)}</p>`).join("")}
+<hr><small>This is automated feedback on structure and use of the case, not an official mark; the teacher’s judgement is final. © 2026 CriteriaHub. Written by Kaz, The Criteria Teacher. CriteriaHub is independent and not affiliated with or endorsed by Cambridge University Press &amp; Assessment. All case study businesses are fictional.</small>
+</body></html>`;
+  const fn = safeName(`${name} ${c.name} ${S.mode} marks`).replace(/ /g, "_") + ".html";
+  const blob = new Blob([h], { type: "text/html" });
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = fn; document.body.appendChild(a); a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+  return fn;
+}
+
 
 function boxStatus(i) {
   const c = C(), q = Q(c), a = answers(), t = a[i] || "";
@@ -1335,7 +1547,7 @@ function renderHeader() {
   $("#modes").innerHTML = ORDER.map(k => `<button class="${S.mode === k ? "on" : ""}" data-mode="${k}" aria-pressed="${S.mode === k}">${DATA.modes[k].short}</button>`).join("");
   const order = ["rules", "warm", "write", "mark"], names = ["Rules", "Warm up", "Write", "Mark"];
   const cur = S.step === "cases" ? "write" : S.step;
-  $("#steps").innerHTML = order.map((s, i) => `<button data-step="${s}" class="${cur === s ? "on" : order.indexOf(cur) > i ? "done" : ""}"><span class="n">${i + 1}</span>${names[i]}</button>`).join("");
+  $("#steps").innerHTML = order.map((s, i) => `<button data-step="${s}" class="${cur === s ? "on" : order.indexOf(cur) > i ? "done" : ""}"><span class="n">${i + 1}</span>${names[i]}</button>`).join("") + (FULL ? `<button class="teach ${S.step === "teacher" || S.step === "tprint" ? "on" : ""}" data-act="teacher">For teachers</button>` : "");
 }
 
 function vRules() {
@@ -1414,6 +1626,8 @@ function vCases() {
 }
 
 function vWrite() {
+  if (S.support === "exam") return vExam();
+  const full = S.support === "practice";
   const m = M(), c = C(), q = Q(c), a = answers(), guide = DATA.boxGuide[S.mode], exC = C(c.exFrom), exQ = exC.q[S.mode];
   const labels = boxLabels(c);
   const st = labels.map((_, i) => boxStatus(i));
@@ -1425,11 +1639,11 @@ function vWrite() {
       <div class="bhead"><span class="bn">Box ${i + 1} of ${labels.length} · one paragraph only</span><span class="bd">${esc(lab)}</span></div>
       <div class="bprompt">${esc(g.prompt)}</div>
       <div class="bhint">${esc(g.hint)}</div>
-      <div class="starters noprint">${starters.map(x => `<button data-ins="${esc(x)}" data-box="${i}">+ ${esc(x)}</button>`).join("")}</div>
+      ${full ? `<div class="starters noprint">${starters.map(x => `<button data-ins="${esc(x)}" data-box="${i}">+ ${esc(x)}</button>`).join("")}</div>` : ""}
       <textarea data-box="${i}" aria-label="Box ${i + 1}: ${esc(lab)}" placeholder="Write box ${i + 1} here…" ${S.mode === "20" && (i === 1 || i === 2) ? 'style="min-height:220px"' : ""}>${esc(a[i] || "")}</textarea>
       <div class="status" id="st${i}">${s.chips.map(ch => `<span class="chip ${ch[0]}">${ch[0] === "ok" ? "✓ " : ""}${esc(ch[1])}</span>`).join("")}<span class="wc">${s.w} words</span></div>
-      <details><summary>What the examiner looks for in this paragraph</summary><div class="rub">${g.rubric.map(r => `<div><b>${r[0]}</b><span>${r[1]}</span><span>${esc(r[2])}</span></div>`).join("")}</div></details>
-      <details><summary>See a top band paragraph for a different business</summary><div class="exm"><div class="cap">${esc(exC.name)}: “${esc(exQ.text)}” Copy the shape, not the content.</div>${legend()}${annotate(exQ.model[i] || "")}</div></details>
+      ${full ? `<details><summary>What the examiner looks for in this paragraph</summary><div class="rub">${g.rubric.map(r => `<div><b>${r[0]}</b><span>${r[1]}</span><span>${esc(r[2])}</span></div>`).join("")}</div></details>
+      <details><summary>See a top band paragraph for a different business</summary><div class="exm"><div class="cap">${esc(exC.name)}: “${esc(exQ.text)}” Copy the shape, not the content.</div>${legend()}${annotate(exQ.model[i] || "")}</div></details>` : ""}
     </div>`;
   }).join("");
   const note = isP1(c) && DATA.paper1Note ? DATA.paper1Note : null;
@@ -1437,6 +1651,7 @@ function vWrite() {
     <aside class="side">${caseCard(c, { toggle: true, weak: c.id === warmCase() ? DATA.warm[S.mode].weak : null })}</aside>
     <section>
       <div class="qbox"><div class="kicker" style="margin-bottom:6px">The question you are answering${q.kind ? " · " + esc(q.kind) : ""}</div><div class="q">${esc(q.text)} <span>[${S.mode} marks]</span></div><div class="sub">${esc(q.kind === "Advise" ? "Advise: recommend what the business should do next, and say why." : q.kind === "Evaluate" ? "Evaluate: judge how well the strategy in the case worked. Do not suggest alternatives." : m.sub || (S.mode === "8" ? "Analyse: two different points, no conclusion." : "Evaluate: half the marks are for judgement."))}</div></div>
+      ${supportBar()}
       <p style="margin-top:18px">Your answer is <b>${labels.length} paragraphs, one per box</b>. Don’t put the whole answer in Box 1.</p>
       <div class="shape">${labels.map((l, i) => `<div class="d ${st[i].ok ? "full" : ""}"><i></i>${esc(l)}</div>`).join("")}</div>
       ${note ? `<div class="note" style="margin-top:14px">${esc(note)}</div>` : ""}
@@ -1445,26 +1660,30 @@ function vWrite() {
 }
 
 function vMark() {
-  const c = C(), q = Q(c), r = markIt(c), a = answers();
+  const exam = S.support === "exam", c = C(), q = Q(c), a = currentBoxes(), r = markIt(c, a), mp = exam ? examMap(answers()[0]) : null, e = examState(), lim = examMinutes(c) * 60000;
+  const taken = exam && e.start ? ((e.end || Date.now()) - e.start) : null;
   const pct = r.total / r.max;
   const band = pct >= 0.85 ? ["Top band", "This would sit at the top of the grid. Compare with the model to see if anything is thin."] : pct >= 0.6 ? ["Nearly there", "The structure works. Fix the lines with a cross below."] : pct >= 0.3 ? ["Halfway", "The ideas are there; the marks are not yet. Start with the first cross."] : ["Starting out", "Go back to the rules, then rebuild one box at a time."];
-  const labels = boxLabels(c);
+  const labels = exam ? mp.labels : boxLabels(c);
   return `<div class="cols">
   <section>
     <div class="kicker">Step four · Your mark · ${esc(c.name)}</div>
+    <div class="supportline"><b>Support level:</b> ${SUPPORT[S.support]}${taken !== null ? ` · <b>Time taken:</b> ${fmt(taken)} of about ${examMinutes(c)} minutes${taken > lim ? ` (<span class="overt">${fmt(taken - lim)} over time</span>)` : ""}` : exam ? " · not timed" : ""}</div>
     <div class="band"><span class="big">${r.total}</span><div><div class="of">out of ${r.max}</div><div class="bl">${band[0]}</div></div></div>
     <p class="tip" style="color:var(--muted);margin-bottom:10px">${band[1]}</p>
+    ${mp && mp.notes.length ? `<div class="note" style="margin-bottom:12px"><b>Paragraph check.</b> ${mp.notes.map(esc).join(" ")}</div>` : ""}
     ${r.gated ? `<div class="note" style="margin-bottom:12px"><b>No knowledge, no marks.</b> Without a definition of the key term, the examiner cannot credit application, analysis or evaluation. Fix Box 1 first.</div>` : ""}
     <div class="aos">${r.AO.map(([n, v, mx]) => `<div class="aor"><span>${n}</span><span class="tr">${Array.from({ length: mx }, (_, i) => `<i class="${i < v ? "f" : ""}"></i>`).join("")}</span><span class="sc">${v}/${mx}</span></div>`).join("")}</div>
     <h3>The examiner’s checklist</h3>
     ${r.checks.map(k => `<button class="kl" data-goto="${k.box}"><span class="ic ${k.ok ? "y" : "n"}">${k.ok ? "✓" : "✗"}</span><span><div class="lb">${esc(k.lb)}</div><div class="wy">${esc(k.wy)}</div></span></button>`).join("")}
-    <p class="disc">Checked against what each paragraph says and the facts in the case, not its length. Tap a line to fix it. This is feedback, not an official mark: your teacher’s mark is final.</p>
+    <p class="small" style="margin-top:14px">Checked against what each paragraph says and the facts in the case, not its length. Tap a line to fix it. This is feedback, not an official mark: your teacher’s mark is final.</p>
     <div class="field noprint"><label for="nm" class="small">Your name, for the printed copy</label><input id="nm" value="${esc(S.name)}"></div>
-    <div class="btnrow noprint"><button class="btn" data-act="print">Print or save as PDF</button><button class="btn" data-act="restart">Start over from the warm up</button></div>
+    <div class="btnrow noprint"><button class="btn" data-act="print">Print or save as PDF</button>${FULL ? `<button class="btn" data-act="download">Download my answer</button>` : ""}<button class="btn" data-act="restart">Start over from the warm up</button></div>
   </section>
   <section>
-    <div class="printonly"><p><b>${esc(S.name || "")}</b> · ${new Date().toLocaleDateString("en-GB")}</p><p>${esc(q.text)} [${S.mode} marks] · Estimated ${r.total}/${r.max}</p></div>
+    <div class="printonly"><p><b>${esc(S.name || "")}</b> · ${new Date().toLocaleDateString("en-GB")}</p><p>${esc(q.text)} [${S.mode} marks] · Estimated ${r.total}/${r.max} · ${SUPPORT[S.support]}${taken !== null ? " · " + fmt(taken) : ""}</p></div>
     <h3>Your response</h3>
+    ${exam ? `<p class="small">Your paragraphs were matched to the jobs below: first paragraph Define${S.mode === "8" ? "" : ", last paragraph Judge"}.</p>` : ""}
     <div class="resp">${a.map((t, i) => `<p><span class="small">${esc(labels[i])}:</span> ${esc(t || "(empty)")}</p>`).join("")}</div>
     <div class="label" style="margin-top:30px">A top band answer for ${esc(c.name)}</div>
     <p class="small">One way to reach the top band, not the only way. Compare its structure with yours: where does it use a figure, and where does it run the chain?</p>
@@ -1478,20 +1697,26 @@ function renderFoot() {
   if (S.step === "rules") { primary = "Try the warm up"; act = "warm"; }
   if (S.step === "warm") { back = "rules"; if (!S.revealed[S.mode]) { primary = "See what the examiner sees"; act = "reveal"; } else { primary = "Now write your own"; act = "cases"; } }
   if (S.step === "cases") { back = "warm"; primary = "Start with the warm up case"; act = "case:" + warmCase(); }
-  if (S.step === "write") {
+  if (S.step === "teacher") { back = "rules"; primary = "Back to the student view"; act = "cases"; }
+  if (S.step === "tprint") { back = "teacher"; primary = "Print or save as PDF"; act = "print"; }
+  if (S.step === "write" && S.support === "exam") { back = "cases"; primary = "Finish and mark"; act = "mark"; }
+  else if (S.step === "write") {
     back = "cases"; const labels = boxLabels();
     const firstBad = labels.findIndex((_, i) => !boxStatus(i).ok);
     primary = firstBad >= 0 ? `Mark it now (box ${firstBad + 1} still needs work)` : "Mark my answer"; act = "mark";
   }
   if (S.step === "mark") { back = "write"; primary = "Try another case"; act = "cases"; }
-  $("#foot").innerHTML = `${back ? `<button class="btn" data-go="${back}">${back === "cases" ? "Cases" : "Back"}</button>` : ""}<button class="btn p" data-act="${act}">${primary}</button>`;
+  $("#foot").innerHTML = `${back ? `<button class="btn" data-go="${back}">${back === "cases" ? "Cases" : back === "teacher" ? "Teacher pack" : "Back"}</button>` : ""}<button class="btn p" data-act="${act}">${primary}</button>`;
 }
 
 function render(scroll = true) {
   renderHeader();
-  const v = { rules: vRules, warm: vWarm, cases: vCases, write: vWrite, mark: vMark }[S.step]();
-  $("#view").innerHTML = v + `<footer class="disc"><b>About this resource</b><p>CriteriaHub is an independent resource. It is not affiliated with, endorsed by or approved by Cambridge University Press &amp; Assessment or Cambridge International Education. Cambridge International AS &amp; A Level Business (9609) is named only to identify the syllabus these materials support.</p><p>All businesses, people and figures in the case studies are fictional. Any resemblance to real organisations or people is coincidental.</p><p>Marks and feedback are estimates to support learning. They are not official marks, and the model answers show one way to reach the top band, not the only way. These are not Cambridge mark schemes. The teacher’s judgement is final.</p><p>References to examiner reports and mark schemes summarise their guidance in our own words. Read the original documents for the full detail.</p><p>© 2026 CriteriaHub. Written by Kaz, The Criteria Teacher. All rights reserved. Do not resell, republish or upload these materials elsewhere without permission.</p></footer>`;
+  if (TICK) { clearInterval(TICK); TICK = null; }
+  document.body.classList.toggle("tpmode", S.step === "tprint");
+  const v = { rules: vRules, warm: vWarm, cases: vCases, write: vWrite, mark: vMark, teacher: vTeacher, tprint: vTPrint }[S.step]();
+  $("#view").innerHTML = v + `<footer class="legal"><b>About this resource</b><p>CriteriaHub is an independent resource. It is not affiliated with, endorsed by or approved by Cambridge University Press &amp; Assessment or Cambridge International Education. Cambridge International AS &amp; A Level Business (9609) is named only to identify the syllabus these materials support.</p><p>All businesses, people and figures in the case studies are fictional. Any resemblance to real organisations or people is coincidental.</p><p>Marks and feedback are estimates to support learning. They are not official marks, and the model answers show one way to reach the top band, not the only way. These are not Cambridge mark schemes. The teacher’s judgement is final.</p><p>References to examiner reports and mark schemes summarise their guidance in our own words. Read the original documents for the full detail.</p><p>© 2026 CriteriaHub. Written by Kaz, The Criteria Teacher. All rights reserved. Do not resell, republish or upload these materials elsewhere without permission.</p></footer>`;
   renderFoot();
+  if (S.step === "write" && S.support === "exam") TICK = setInterval(tickClock, 1000);
   if (scroll) window.scrollTo(0, 0);
   save();
 }
@@ -1519,12 +1744,17 @@ document.addEventListener("click", e => {
     ta.value = before + pre + ins + " " + after; const pos = (before + pre + ins + " ").length;
     ta.focus(); ta.setSelectionRange(pos, pos); answers()[i] = ta.value; save(); refreshBox(i); return;
   }
+  if (t.dataset.support) { S.support = t.dataset.support; render(false); return; }
+  if (t.dataset.tp) { S.tp = t.dataset.tp; S.step = "tprint"; render(); return; }
   const act = t.dataset.act; if (!act) return;
   if (act === "warm") { S.step = "warm"; render(); }
   else if (act === "reveal") { S.revealed[S.mode] = true; render(false); }
   else if (act === "cases") { S.step = "cases"; render(); }
   else if (act.startsWith("case:")) { S.caseId = act.slice(5); S.step = "write"; render(); }
-  else if (act === "mark") { S.step = "mark"; render(); }
+  else if (act === "mark") { if (S.support === "exam") { const e = examState(); if (e.start && !e.end) e.end = Date.now(); } S.step = "mark"; render(); }
+  else if (act === "teacher") { S.step = "teacher"; render(); }
+  else if (act === "download") { downloadAnswer(); }
+  else if (act === "resetclock") { S.exam[akey()] = { start: null, end: null }; S.ans[akey()] = [""]; render(false); }
   else if (act === "hidecase") { S.hideCase = !S.hideCase; render(false); }
   else if (act === "print") { window.print(); }
   else if (act === "restart") { S.ticks[S.mode] = {}; S.revealed[S.mode] = false; S.step = "warm"; render(); }
@@ -1532,6 +1762,7 @@ document.addEventListener("click", e => {
 document.addEventListener("input", e => {
   const t = e.target;
   if (t.tagName === "TEXTAREA" && t.dataset.box !== undefined) { answers()[+t.dataset.box] = t.value; save(); refreshBox(+t.dataset.box); }
+  if (t.tagName === "TEXTAREA" && t.dataset.exam) { answers()[0] = t.value; const e = examState(); if (!e.start && t.value.trim()) e.start = Date.now(); save(); const mp = examMap(t.value); const pc = $("#pcount"); if (pc) pc.textContent = mp.n + " paragraph" + (mp.n === 1 ? "" : "s") + " · " + words(t.value) + " words"; tickClock(); }
   if (t.id === "nm") { S.name = t.value; save(); }
 });
 render();

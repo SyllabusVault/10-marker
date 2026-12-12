@@ -192,6 +192,7 @@ summary{cursor:pointer;color:var(--c7);font-weight:600;font-size:14px}
 .foot .btn{min-width:110px}
 .foot .btn.p{min-width:300px;padding:13px 22px;font-size:16px}
 .copy{font-size:12.5px;color:var(--faint);margin:40px 0 20px;max-width:540px}
+.disc{font-size:12.5px;line-height:1.5;color:var(--muted);border-top:1px solid var(--rule);margin:48px 0 24px;padding-top:14px;max-width:760px}.disc b{display:block;font-weight:600;margin-bottom:4px;color:var(--text)}.disc p{margin:0 0 6px}@media print{.disc{margin-top:24px}}
 .printonly{display:none}
 @media (max-width:900px){
   .cols,.wcols{grid-template-columns:1fr;gap:30px}
@@ -728,8 +729,7 @@ function vRules() {
     <div class="label">Your answer is ${m.shape.length} paragraphs, one job each</div>
     <div class="shape">${m.shape.map(s => `<div class="d"><i></i>${s}</div>`).join("")}</div>
     <div class="note" style="margin-top:18px"><b>Paper 1:</b> ${esc(DATA.paper1Note)}</div>
-  </section></div>
-  <p class="copy">© CriteriaHub. An independent resource, not affiliated with or endorsed by Cambridge University Press &amp; Assessment. The marking is automated feedback on structure and use of the case; it is not an official mark.</p>`;
+  </section></div>`;
 }
 
 function vWarm() {
@@ -848,7 +848,7 @@ function renderFoot() {
 function render(scroll = true) {
   renderHeader();
   const v = { rules: vRules, warm: vWarm, cases: vCases, write: vWrite, mark: vMark }[S.step]();
-  $("#view").innerHTML = v;
+  $("#view").innerHTML = v + `<footer class="disc"><b>About this resource</b><p>CriteriaHub is an independent resource. It is not affiliated with, endorsed by or approved by Cambridge University Press &amp; Assessment or Cambridge International Education. Cambridge International AS &amp; A Level Business (9609) is named only to identify the syllabus these materials support.</p><p>All businesses, people and figures in the case studies are fictional. Any resemblance to real organisations or people is coincidental.</p><p>Marks and feedback are estimates to support learning. They are not official marks, and the model answers show one way to reach the top band, not the only way. These are not Cambridge mark schemes. The teacher’s judgement is final.</p><p>References to examiner reports and mark schemes summarise their guidance in our own words. Read the original documents for the full detail.</p><p>© 2026 CriteriaHub. Written by Kaz, The Criteria Teacher. All rights reserved. Do not resell, republish or upload these materials elsewhere without permission.</p></footer>`;
   renderFoot();
   if (scroll) window.scrollTo(0, 0);
   save();

@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Plan of Action Builder · Paper 3 Question 3 · Free sample</title>
+<meta name="claude:search" content="A study tool for IB Business Management HL Paper 3 Question 3. Students read a fictional social enterprise case with six resources, plan a five year plan of action, write it stage by stage with live checks against criteria A to D, then mark themselves out of 17. Deep green and cream exam practice workbook.">
+<style>
+:root{
+  --green:#1f4d3a; --green2:#2e6b52; --cream:#f7f1e3; --paper:#fffdf8; --ink:#1d1d1b; --muted:#5f5a50; --line:#ddd3bd;
+  --cA:#2e6b52; --cB:#9a6a1c; --cC:#9b3b2f; --cD:#3f5468;
+  --ok:#2e6b52; --warn:#9a6a1c; --bad:#9b3b2f; --info:#3f5468;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:600;color:var(--green);margin:0 0 .4em}
+h1{font-size:1.6rem} h2{font-size:1.25rem} h3{font-size:1.05rem}
+header{background:var(--green);color:var(--cream);padding:14px 20px}
+header .brand{font-family:Georgia,serif;font-size:.9rem;letter-spacing:.04em;opacity:.9}
+header h1{color:var(--cream);margin:2px 0 0}
+header .sub{font-size:.9rem;opacity:.9}
+.tag{display:inline-block;background:var(--cream);color:var(--green);font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding:10px 20px;background:#efe6d0;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav button{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:7px 12px;border-radius:8px;cursor:pointer;font:inherit;font-size:.9rem}
+nav button.on{background:var(--green);color:var(--cream);border-color:var(--green)}
+main{max-width:1180px;margin:0 auto;padding:18px 20px 40px}
+.panel{display:none}.panel.on{display:block}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:14px}
+.muted{color:var(--muted)} .small{font-size:.85rem}
+.qbox{border-left:5px solid var(--green);background:#eef4ef;padding:12px 14px;border-radius:6px;font-weight:600}
+.res{border:1px solid var(--line);border-radius:8px;margin:10px 0;background:#fff}
+.res h3{background:#f3ecdb;margin:0;padding:8px 12px;border-radius:8px 8px 0 0;font-size:1rem}
+.res .body{padding:10px 14px}
+table{border-collapse:collapse;margin:8px 0;font-size:.9rem}
+th,td{border:1px solid var(--line);padding:5px 9px;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{background:#f3ecdb}
+blockquote{margin:8px 0;padding:6px 12px;border-left:3px solid var(--line);background:#fbf8f0}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+label{display:block;font-weight:600;margin:12px 0 4px}
+.hint{font-size:.85rem;color:var(--muted);margin:0 0 6px}
+textarea,input[type=text]{width:100%;border:1px solid #cfc4aa;border-radius:6px;padding:8px 10px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}
+textarea:focus,input:focus{outline:2px solid var(--green2);outline-offset:0}
+.wc{font-size:.78rem;color:var(--muted);text-align:right}
+.planrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.planrow textarea{min-height:90px;font-size:.88rem}
+.planhead{font-weight:700;font-size:.8rem;color:var(--green)}
+@media(max-width:900px){.planrow{grid-template-columns:1fr}}
+.crit{display:inline-block;font-size:.72rem;font-weight:700;color:#fff;padding:1px 7px;border-radius:999px;margin-right:4px;vertical-align:middle}
+.cA{background:var(--cA)}.cB{background:var(--cB)}.cC{background:var(--cC)}.cD{background:var(--cD)}
+.checks{position:sticky;top:64px}
+.chk{display:flex;gap:8px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:.88rem}
+.chk:last-child{border-bottom:0}
+.dot{flex:0 0 12px;height:12px;border-radius:50%;margin-top:5px}
+.d-ok{background:var(--ok)}.d-warn{background:var(--warn)}.d-bad{background:var(--bad)}.d-info{background:var(--info)}
+.tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+.tool{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;font-size:.88rem}
+.tool b{color:var(--green)}
+.tool.sit{border-color:#e2c48a;background:#fdf6e6}
+.btn{border:0;background:var(--green);color:var(--cream);padding:9px 14px;border-radius:8px;cursor:pointer;font:inherit;font-weight:600}
+.btn.alt{background:#fff;color:var(--green);border:1px solid var(--green)}
+.btn.danger{background:#fff;color:var(--bad);border:1px solid var(--bad)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.sa{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:10px 0;background:#fff}
+.sa label{font-weight:400;display:flex;gap:8px;margin:5px 0;align-items:flex-start}
+.sa label input{margin-top:5px}
+.total{font-family:Georgia,serif;font-size:1.4rem;color:var(--green)}
+footer{max-width:1180px;margin:0 auto;padding:16px 20px 30px;font-size:.8rem;color:var(--muted);border-top:1px solid var(--line)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.35);display:none;align-items:center;justify-content:center;z-index:20}
+.modal.on{display:flex}
+.modal .card{max-width:420px}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--green);color:var(--cream);padding:8px 14px;border-radius:8px;font-size:.9rem;display:none;z-index:30}
+.note{background:#f3ecdb;border-radius:8px;padding:10px 12px;font-size:.9rem}
+ul.tight{margin:6px 0;padding-left:20px} ul.tight li{margin:3px 0}
+@media print{nav,.checks,.row,header .tag,#saveNote{display:none!important}.panel{display:block!important}body{background:#fff}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">The Criteria Teacher · CriteriaHub</div>
+  <h1>The Plan of Action Builder <span class="tag">Free sample</span></h1>
+  <div class="sub">IB Business Management, HL Paper 3, Question 3 [17 marks]. One case in this sample.</div>
+</header>
+<nav id="nav">
+  <button data-p="p0" class="on">How it works</button>
+  <button data-p="p1">1 · Read the case</button>
+  <button data-p="p2">2 · Plan</button>
+  <button data-p="p3">3 · Tools</button>
+  <button data-p="p4">4 · Write</button>
+  <button data-p="p5">5 · Check and export</button>
+</nav>
+<main>
+
+<!-- HOW IT WORKS -->
+<section class="panel on" id="p0">
+  <div class="card">
+    <h2>What Question 3 asks for</h2>
+    <p>Question 3 asks you to recommend a plan of action for a social enterprise over the next five years. It is marked on four criteria, not as a 10 mark essay.</p>
+    <table>
+      <tr><th>Criterion</th><th>What it rewards</th><th>Marks</th></tr>
+      <tr><td><span class="crit cA">A</span> Use of resources</td><td style="text-align:left">Using every resource to support your plan, not copying it</td><td>4</td></tr>
+      <tr><td><span class="crit cB">B</span> Tools and theories</td><td style="text-align:left">Tools and theories applied to this organisation to make a decision</td><td>4</td></tr>
+      <tr><td><span class="crit cC">C</span> Evaluation</td><td style="text-align:left">The expected impact of the plan on at least two areas of the business, with trade offs</td><td>6</td></tr>
+      <tr><td><span class="crit cD">D</span> Sequencing</td><td style="text-align:left">A clear, logical order of actions over the five years</td><td>3</td></tr>
+      <tr><th>Total</th><th></th><th>17</th></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Five things examiners keep reporting</h2>
+    <ul class="tight">
+      <li><b>Name the resource.</b> Write "Resource 4 shows..." and say why it supports your action. Copying the stimulus earns nothing.</li>
+      <li><b>SWOT and STEEPLE are situational tools.</b> Sorting the stimulus into a SWOT does not help you decide anything. Use a tool that helps you choose or plan the action.</li>
+      <li><b>A trade off is not a disadvantage.</b> A disadvantage is a direct drawback. A trade off is what another area of the business, or another stakeholder, gives up so the plan can work.</li>
+      <li><b>Read the offers critically.</b> Check that the organisation can actually do what a resource suggests before you build your plan on it.</li>
+      <li><b>No limitations section.</b> Questioning the stimulus or asking for more information earns nothing in Paper 3. A closing summary is not needed either.</li>
+    </ul>
+    <p class="small muted">Sources: IB Business Management guide (first assessment 2024), Paper 3 markschemes and the May 2024 and May 2026 subject reports. Wording here is our own summary.</p>
+  </div>
+  <div class="card">
+    <h2>How to use the builder</h2>
+    <ol>
+      <li><b>Read the case.</b> Tick each resource once you understand what it tells you.</li>
+      <li><b>Plan.</b> Fill in the grid: action, evidence, tool, area of the business, trade off.</li>
+      <li><b>Tools.</b> Choose tools that help you decide or plan.</li>
+      <li><b>Write.</b> Write your plan stage by stage. The checks panel updates as you type.</li>
+      <li><b>Check and export.</b> Mark yourself against A to D, then copy or download your work.</li>
+    </ol>
+    <p class="note">Your work saves in this browser on this device only. Download a copy before you clear your browser or change device. The checks look for features of strong answers. They cannot judge quality, and they are not a mark.</p>
+    <div class="row"><button class="btn" data-go="p1">Start with the case</button></div>
+  </div>
+</section>
+
+<!-- CASE -->
+<section class="panel" id="p1">
+  <div class="card">
+    <h2>Second Byte Cooperative (SBC)</h2>
+    <p class="small muted">A fictional social enterprise in the fictional Republic of Tessara. All people, organisations and figures are invented.</p>
+    <div class="qbox">3. Using all the resources provided and your knowledge of business management tools and theories, recommend a possible plan of action for SBC over the next five years. [17]</div>
+  </div>
+  <div id="resources"></div>
+  <div class="row"><button class="btn" data-go="p2">Next: plan</button></div>
+</section>
+
+<!-- PLAN -->
+<section class="panel" id="p2">
+  <div class="card">
+    <h2>Plan before you write</h2>
+    <p class="hint">Spend a few minutes here in the exam too. A planned answer is far easier to sequence.</p>
+    <label for="aimPlan">Your aim in one sentence</label>
+    <p class="hint">What should SBC look like in five years? Link the social mission to financial sustainability.</p>
+    <input type="text" id="aimPlan" data-save>
+    <h3 style="margin-top:16px">Planning grid</h3>
+    <p class="hint">One row per stage. Keep notes short.</p>
+    <div class="planrow">
+      <div class="planhead">Stage</div><div class="planhead">Main action</div><div class="planhead">Evidence (Resource number)</div><div class="planhead">Tool or theory</div><div class="planhead">Area affected and trade off</div>
+    </div>
+    <div id="planGrid"></div>
+  </div>
+  <div class="card">
+    <h3>Critical reading questions</h3>
+    <p class="hint">Answer these for yourself before you commit to a plan.</p>
+    <ul class="tight">
+      <li>Can SBC supply what each offer in Resource 5 asks for, with the capacity and laptops it has?</li>
+      <li>What would each offer do to SBC's cooperative structure and its mission?</li>
+      <li>Which resource explains why SBC's gross profit margin has fallen?</li>
+      <li>Which external change in Resource 6 helps SBC, and which one threatens it?</li>
+    </ul>
+  </div>
+  <div class="row"><button class="btn alt" data-go="p1">Back</button><button class="btn" data-go="p3">Next: tools</button></div>
+</section>
+
+<!-- TOOLS -->
+<section class="panel" id="p3">
+  <div class="card">
+    <h2>Choose tools that help you decide</h2>
+    <p>Criterion B rewards tools and theories that are <b>applied</b> to SBC and help you make or plan a decision. Any business theory counts if you use it to make the decision. A named tool with no SBC figures or names earns very little.</p>
+    <p class="small muted">The business management toolkit, from the subject guide. Paper 3 is HL only, so every tool here is available to you.</p>
+    <div class="tools" id="toolList"></div>
+  </div>
+  <div class="card">
+    <h3>Theories that often work in a plan of action</h3>
+    <p class="hint">These come from the syllabus content. Use them as decision tools, with SBC's figures.</p>
+    <ul class="tight">
+      <li>Capacity utilisation and economies of scale (Resources 2 and 6)</li>
+      <li>Strategic alliances and joint ventures as methods of growth (Resource 5)</li>
+      <li>Sources of finance, cash flow and investment appraisal (Resources 2 and 6)</li>
+      <li>Motivation theories and organisational culture (Resource 4)</li>
+      <li>Quality assurance (Resource 4)</li>
+      <li>Branding, positioning and pricing (Resources 5 and 6)</li>
+    </ul>
+    <p class="small muted">Break even analysis looks at the short term, so it usually suits a five year plan less well.</p>
+  </div>
+  <div class="row"><button class="btn alt" data-go="p2">Back</button><button class="btn" data-go="p4">Next: write</button></div>
+</section>
+
+<!-- WRITE -->
+<section class="panel" id="p4">
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <h2>Write your plan of action</h2>
+        <p class="hint">Write in full sentences. In the exam you write these as paragraphs one after another, with no headings needed.</p>
+
+        <label for="w_aim"><span class="crit cD">D</span>Opening: the aim of your plan</label>
+        <p class="hint">One or two sentences. State the plan and its aim. Do not repeat your answers to Questions 1 and 2.</p>
+        <textarea id="w_aim" data-save data-write style="min-height:70px"></textarea><div class="wc" data-wc="w_aim"></div>
+
+        <label for="w_s1"><span class="crit cA">A</span><span class="crit cB">B</span><span class="crit cC">C</span><span class="crit cD">D</span>Stage 1: Year 1</label>
+        <p class="hint">What SBC does first and why it must come first. Name the resources and apply a tool to SBC's figures.</p>
+        <textarea id="w_s1" data-save data-write style="min-height:160px"></textarea><div class="wc" data-wc="w_s1"></div>
+
+        <label for="w_s2"><span class="crit cA">A</span><span class="crit cB">B</span><span class="crit cC">C</span><span class="crit cD">D</span>Stage 2: Years 2 and 3</label>
+        <p class="hint">Build on Stage 1. What becomes possible now that Stage 1 is done?</p>
+        <textarea id="w_s2" data-save data-write style="min-height:160px"></textarea><div class="wc" data-wc="w_s2"></div>
+
+        <label for="w_s3"><span class="crit cA">A</span><span class="crit cB">B</span><span class="crit cC">C</span><span class="crit cD">D</span>Stage 3: Years 4 and 5</label>
+        <p class="hint">Where the plan ends up, and how SBC will know whether it has worked.</p>
+        <textarea id="w_s3" data-save data-write style="min-height:160px"></textarea><div class="wc" data-wc="w_s3"></div>
+
+        <label for="w_ev"><span class="crit cC">C</span>Impact and trade offs</label>
+        <p class="hint">Weigh the expected impact on at least two areas of the business (for example operations and human resources). Who or what gives something up so the plan can work? You can also weave this evaluation into each stage.</p>
+        <textarea id="w_ev" data-save data-write style="min-height:160px"></textarea><div class="wc" data-wc="w_ev"></div>
+
+        <p class="small muted">Total words: <b id="totalWords">0</b></p>
+        <div class="row"><button class="btn alt" data-go="p3">Back</button><button class="btn" data-go="p5">Next: check and export</button></div>
+      </div>
+    </div>
+    <div class="checks">
+      <div class="card">
+        <h3>Live checks</h3>
+        <p class="small muted">Green: feature found. Amber: worth a look. Red: likely to cost marks. Blue: for information.</p>
+        <div id="liveChecks"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECK AND EXPORT -->
+<section class="panel" id="p5">
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <h2>Mark yourself</h2>
+        <p class="hint">Reread your answer, then choose the level that fits best for each criterion. Be honest: this is practice.</p>
+        <div id="selfAssess"></div>
+        <p>Your self assessment: <span class="total" id="saTotal">0</span> <span class="muted">/ 17</span></p>
+        <p class="small muted">This is a self check, not an official mark: your teacher's mark is final.</p>
+      </div>
+      <div class="card">
+        <h3>Export</h3>
+        <p class="hint">Your answer, the check results and your self assessment in one plain text file.</p>
+        <div class="row">
+          <button class="btn" id="btnCopy">Copy to clipboard</button>
+          <button class="btn alt" id="btnDownload">Download as a text file</button>
+          <button class="btn alt" id="btnPrint">Print</button>
+          <button class="btn danger" id="btnClear">Clear my work</button>
+        </div>
+        <p class="small muted" id="saveNote">Saved in this browser.</p>
+      </div>
+    </div>
+    <div class="checks">
+      <div class="card">
+        <h3>Check results</h3>
+        <div id="finalChecks"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© CriteriaHub 2026. The Plan of Action Builder, free sample. Self check, not an official mark.</p>
+  <p>CriteriaHub has been developed independently from and is not endorsed by the International Baccalaureate.</p>
+  <p>The full version has six cases.</p>
+</footer>
+
+<div class="modal" id="modal"><div class="card">
+  <h3>Clear all your work?</h3>
+  <p>This deletes your plan, your answer and your self assessment from this browser. Download a copy first if you want to keep it.</p>
+  <div class="row"><button class="btn danger" id="mYes">Clear everything</button><button class="btn alt" id="mNo">Cancel</button></div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+"use strict";
+var KEY="ctt_p3_builder_sample_v1";
+
+/* ---------- CASE DATA ---------- */
+var CASE={
+ name:"Second Byte Cooperative", short:"SBC",
+ resources:[
+ {n:1,title:"Resource 1: About SBC",html:
+ "<p>Second Byte Cooperative (SBC) was set up in 2019 in Marovia, the capital of the Republic of Tessara. It is a worker cooperative owned by its 34 members, who each have one vote at the annual general meeting.</p>"+
+ "<p>SBC collects used laptops donated by large businesses, wipes their data, repairs them and sells them at low prices to families on low incomes, so that their children can study at home. Laptops that cannot be repaired are taken apart and their parts are reused or recycled.</p>"+
+ "<p>SBC also runs a six month trainee programme. Young people who are not in education, employment or training learn to repair laptops alongside SBC's technicians and are paid a training wage.</p>"+
+ "<p><b>Mission statement:</b> \"A working laptop for every child, and a working future for every trainee.\"</p>"},
+ {n:2,title:"Resource 2: Selected financial and operations data",html:
+ "<table><tr><th></th><th>2023</th><th>2024</th><th>2025</th></tr>"+
+ "<tr><td>Laptops sold (units)</td><td>3 100</td><td>3 700</td><td>4 200</td></tr>"+
+ "<tr><td>Average selling price ($)</td><td>180</td><td>175</td><td>170</td></tr>"+
+ "<tr><td>Sales revenue ($)</td><td>558 000</td><td>647 500</td><td>714 000</td></tr>"+
+ "<tr><td>Cost of sales ($)</td><td>294 500</td><td>373 700</td><td>462 000</td></tr>"+
+ "<tr><td>Gross profit ($)</td><td>263 500</td><td>273 800</td><td>252 000</td></tr>"+
+ "<tr><td>Expenses ($)</td><td>330 000</td><td>352 000</td><td>371 000</td></tr>"+
+ "<tr><td>Grants received ($)</td><td>120 000</td><td>95 000</td><td>60 000</td></tr>"+
+ "<tr><td>Surplus or (deficit) ($)</td><td>53 500</td><td>16 800</td><td>(59 000)</td></tr></table>"+
+ "<ul class='tight'><li>The workshop can refurbish up to 5 000 laptops a year on one shift.</li>"+
+ "<li>Adding a second shift would raise capacity to 9 000 laptops a year. It would need $250 000 of new equipment and 18 more technicians.</li>"+
+ "<li>In 2025, donations fell, so SBC bought 880 used laptops from brokers to meet demand. This raised the cost of sales per laptop.</li></ul>"},
+ {n:3,title:"Resource 3: SBC impact report extract",html:
+ "<table><tr><th></th><th>2023</th><th>2024</th><th>2025</th></tr>"+
+ "<tr><td>Trainees starting the programme</td><td>40</td><td>48</td><td>52</td></tr>"+
+ "<tr><td>Trainees completing the programme</td><td>31</td><td>39</td><td>38</td></tr>"+
+ "<tr><td>Completers in paid work six months later</td><td>22</td><td>30</td><td>24</td></tr>"+
+ "<tr><td>Average waiting time for a family laptop (weeks)</td><td>3</td><td>5</td><td>9</td></tr>"+
+ "<tr><td>Electronic waste kept out of landfill (tonnes)</td><td>7.4</td><td>8.9</td><td>10.1</td></tr></table>"},
+ {n:4,title:"Resource 4: Stakeholder views",html:
+ "<blockquote><b>Parent of a Year 9 pupil:</b> \"SBC's laptops cost far less than new ones in the shops, but we waited nine weeks. My son started the school year without one.\"</blockquote>"+
+ "<blockquote><b>Lina Ferro, workshop leader and SBC member:</b> \"We already work overtime most weeks. If we take on dozens of new staff, the founding members will be outvoted and we could lose what makes us a cooperative.\"</blockquote>"+
+ "<blockquote><b>2025 trainee:</b> \"The training changed my life. But the technicians are so busy now that we often fix laptops on our own, without anyone checking our work.\"</blockquote>"+
+ "<blockquote><b>IT manager, Halvora Bank (SBC's largest donor):</b> \"From 2027 we will only donate to refurbishers that hold an independent data destruction certificate. Certification costs about $45 000, plus $8 000 a year for audits.\"</blockquote>"},
+ {n:5,title:"Resource 5: Two offers received by SBC in 2025",html:
+ "<p><b>Offer A: Ministry of Education tender.</b> The Ministry wants 12 000 refurbished laptops a year for three years, starting in September 2027, at a fixed price of $150 each. Suppliers must hold a data destruction certificate. Late deliveries are fined.</p>"+
+ "<p><b>Offer B: Ondra Electronics alliance.</b> Ondra, a national retailer with 140 stores, will start an in store trade in scheme. It offers to pass up to 8 000 used laptops a year to SBC free of charge. In return, SBC would refurbish laptops sold in Ondra stores under the brand \"Ondra Renew\" at $210 each, with SBC receiving $140 per laptop. The agreement would last five years, and SBC could not work with any other retailer during that time. SBC could keep selling to families under its own name.</p>"},
+ {n:6,title:"Resource 6: The market for refurbished laptops in Tessara",html:
+ "<ul class='tight'><li>The share of large Tessaran businesses that lease their laptops, rather than buy them, rose from 18% in 2021 to 41% in 2025. Leased laptops go back to the leasing company, not to donation schemes.</li>"+
+ "<li>From 2028, a new law will require electronics retailers to collect old devices from customers and send them for reuse or recycling.</li>"+
+ "<li>The government's digital inclusion target is a laptop for every secondary school pupil by 2030. About 310 000 secondary pupils in low income households do not have their own laptop.</li>"+
+ "<li>ReBoot Tessara, a for profit refurbisher, sells laptops at an average of $195 with a 12 month warranty. SBC offers a six month warranty.</li>"+
+ "<li>Tessara has a national shortage of skilled repair technicians.</li></ul>"}
+ ]
+};
+
+var TOOLS=[
+ {k:"SWOT analysis",re:/\bswot\b/i,sit:true,note:"Situational. Only useful if a separate, evaluated plan follows it."},
+ {k:"STEEPLE analysis",re:/\bsteeple\b/i,sit:true,note:"Situational. Sorting Resource 6 into STEEPLE headings does not decide anything."},
+ {k:"Ansoff matrix",re:/\bansoff\b/i,note:"Classify each offer: is it market development, market penetration or product development? How risky is that?"},
+ {k:"Boston Consulting Group (BCG) matrix",re:/\b(bcg|boston consulting)/i,note:"Needs a portfolio of products. Harder to use for SBC."},
+ {k:"Business plan",re:/\bbusiness plan\b/i,note:"Can frame the whole five year plan."},
+ {k:"Decision trees",re:/\bdecision tree/i,note:"Compare Offer A, Offer B and doing neither, using SBC's figures."},
+ {k:"Descriptive statistics",re:/\b(descriptive statistics|median|quartiles?|standard deviation|the mean|mean average)\b/i,note:"Use the trends in Resources 2 and 3 as evidence."},
+ {k:"Circular business models",re:/\b(circular (business|supply)? ?models?|resource recovery|product life extension|sharing model|product service system)/i,note:"SBC is a product life extension model. How does Resource 6 change its supply?"},
+ {k:"Force field analysis",re:/\bforce ?field/i,note:"Weigh driving and restraining forces for your plan, taken from the resources."},
+ {k:"Gantt chart",re:/\bgantt\b/i,note:"Sequence the actions over five years. Strong support for criterion D."},
+ {k:"Hofstede's cultural dimensions",re:/\bhofstede/i,note:"Rarely relevant to SBC, which works in one country."},
+ {k:"Porter's generic strategies",re:/\bporter/i,note:"Cost leadership or differentiation against ReBoot Tessara?"},
+ {k:"Contribution (make or buy, contribution costing, absorption costing)",re:/\b(contribution (costing|per unit|per laptop|analysis)|unit contribution|make or buy|absorption costing)\b/i,note:"Compare $150 per laptop (Offer A) with $140 per laptop (Offer B) against SBC's costs."},
+ {k:"Critical path analysis",re:/\bcritical path/i,note:"Order the tasks for certification and a second shift."},
+ {k:"Simple linear regression",re:/\b(linear regression|line of best fit)\b/i,note:"Forecast demand or donations from the trends."}
+];
+var THEORIES=[
+ ["capacity utilisation",/capacity utili[sz]ation/i],["economies of scale",/(dis)?economies of scale/i],
+ ["strategic alliance",/strategic alliance/i],["joint venture",/joint venture/i],["outsourcing",/outsourc/i],
+ ["investment appraisal",/(investment appraisal|payback|average rate of return|\bnpv\b|net present value)/i],
+ ["cash flow",/cash ?flow/i],["sources of finance",/(sources? of finance|bank loan|crowdfund|microfinance|loan capital|share capital)/i],
+ ["ratio analysis",/(gross profit margin|profit margin|current ratio|gearing)/i],
+ ["motivation theory",/(maslow|herzberg|mcclelland|deci and ryan|self determination|taylor|equity theory|adams)/i],
+ ["organisational culture",/organi[sz]ational culture|culture clash/i],["change management",/resistance to change/i],
+ ["quality assurance",/quality (assurance|control)/i],["lean production",/lean production|kaizen/i],
+ ["marketing mix",/(marketing mix|branding|brand image|positioning|segmentation|target market)/i],
+ ["pricing",/(penetration pricing|cost plus|price discrimination|premium pricing|loss leader|dynamic pricing|competitive pricing)/i],
+ ["triple bottom line",/triple bottom line/i],["break even",/break[\s-]?even/i]
+];
+var AREAS={
+ "finance":/(finance|financial|cash|surplus|deficit|profit|revenue|cost|loan|grant|margin|invest|\$)/i,
+ "human resources":/(staff|technician|trainee|employee|worker|member|recruit|training|motivat|workforce|overtime|human resource)/i,
+ "operations":/(capacity|shift|quality|supply|production|workshop|certificat|stock|refurbish|operations|efficien)/i,
+ "marketing":/(price|pricing|brand|customer|famil|parent|market|promotion|warranty|positioning|competitor)/i
+};
+var STAKE=[["families",/(famil|parent|pupil|child)/i],["members",/\bmembers?\b|founding/i],["trainees",/trainee/i],["technicians",/technician/i],["donors",/(donor|halvora)/i],["the Ministry",/ministry|government/i],["Ondra",/ondra/i],["competitors",/(reboot|competitor)/i],["lenders",/(bank loan|lender|\bbank\b)/i]];
+
+/* ---------- STATE ---------- */
+var state={};
+function load(){try{var s=localStorage.getItem(KEY);if(s)state=JSON.parse(s)||{};}catch(e){state={};}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));setSaveNote("Saved in this browser.");}catch(e){setSaveNote("This browser is not saving your work. Download a copy before you leave.");}}
+function setSaveNote(t){var n=document.getElementById("saveNote");if(n)n.textContent=t;}
+function $(id){return document.getElementById(id);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c];});}
+function toast(t){var el=$("toast");el.textContent=t;el.style.display="block";clearTimeout(toast._t);toast._t=setTimeout(function(){el.style.display="none";},2200);}
+
+/* ---------- RENDER CASE ---------- */
+function renderCase(){
+ var h="";CASE.resources.forEach(function(r){
+  h+="<div class='res'><h3>"+r.title+"</h3><div class='body'>"+r.html+
+  "<label style='font-weight:400;display:flex;gap:6px;align-items:center;margin-top:8px'><input type='checkbox' data-read='"+r.n+"'> I understand what this resource tells me</label></div></div>";
+ });
+ $("resources").innerHTML=h;
+ document.querySelectorAll("[data-read]").forEach(function(cb){
+  var k="read"+cb.getAttribute("data-read");cb.checked=!!state[k];
+  cb.addEventListener("change",function(){state[k]=cb.checked;save();});
+ });
+}
+function renderPlan(){
+ var stages=["Year 1","Years 2 and 3","Years 4 and 5"],cols=["act","ev","tool","area"],h="";
+ stages.forEach(function(s,i){
+  h+="<div class='planrow'><div><b>"+s+"</b></div>";
+  cols.forEach(function(c){h+="<textarea data-save id='pg_"+i+"_"+c+"' aria-label='"+s+" "+c+"'></textarea>";});
+  h+="</div>";
+ });
+ $("planGrid").innerHTML=h;
+}
+function renderTools(){
+ var h="";TOOLS.forEach(function(t){h+="<div class='tool"+(t.sit?" sit":"")+"'><b>"+t.k+"</b><br>"+t.note+"</div>";});
+ $("toolList").innerHTML=h;
+}
+var SA=[
+ {c:"A",name:"Use of resources",max:4,levels:[
+  [0,"No use of the resources."],
+  [1,"I refer to the resources very little, or the references do not support my plan."],
+  [2,"I refer to some resources (around three), but only on the surface."],
+  [3,"I use most of the resources (around four) to support my plan."],
+  [4,"I use all the resources (at least five) and each one clearly supports an action in my plan."]]},
+ {c:"B",name:"Tools and theories",max:4,levels:[
+  [0,"No tools or theories."],
+  [1,"I name a tool or theory but barely apply it."],
+  [2,"I apply tools or theories, but on the surface or in a generic way."],
+  [3,"I apply suitable tools or theories to SBC reasonably well."],
+  [4,"I apply suitable tools or theories to SBC effectively, with SBC's figures, and they drive my decisions."]]},
+ {c:"C",name:"Evaluation",max:6,levels:[
+  [0,"No evaluation."],
+  [2,"(1 to 2) Mostly description, with little analysis of the plan's impact on areas of the business."],
+  [4,"(3 to 4) I analyse the plan's impact on some areas of the business, with some evaluation that is not kept up."],
+  [6,"(5 to 6) I evaluate the impact on the relevant areas of the business throughout, and weigh the trade offs between them."]],
+  note:"Within a band, take the lower mark if you only just reach it."},
+ {c:"D",name:"Sequencing",max:3,levels:[
+  [0,"Incoherent, or only one idea."],
+  [1,"Little sequencing of ideas."],
+  [2,"A plan with ideas, but not always in a clear order."],
+  [3,"Suitable ideas in a clear, coherent order over the five years."]]}
+];
+function renderSA(){
+ var h="";SA.forEach(function(s){
+  h+="<div class='sa'><b><span class='crit c"+s.c+"'>"+s.c+"</span>"+s.name+" (out of "+s.max+")</b>";
+  s.levels.forEach(function(l){
+   if(s.c==="C"&&l[0]>0){
+    var lo=l[0]-1,hi=l[0];
+    h+="<div style='margin:5px 0'>"+esc(l[1])+"<br>";
+    [lo,hi].forEach(function(v){h+="<label style='display:inline-flex;margin-right:14px'><input type='radio' name='sa"+s.c+"' value='"+v+"'> "+v+"</label>";});
+    h+="</div>";
+   }else{
+    h+="<label><input type='radio' name='sa"+s.c+"' value='"+l[0]+"'> <span><b>"+l[0]+"</b> "+esc(l[1])+"</span></label>";
+   }
+  });
+  if(s.note)h+="<p class='small muted'>"+s.note+"</p>";
+  h+="</div>";
+ });
+ $("selfAssess").innerHTML=h;
+ SA.forEach(function(s){
+  document.querySelectorAll("input[name=sa"+s.c+"]").forEach(function(r){
+   if(String(state["sa"+s.c])===r.value)r.checked=true;
+   r.addEventListener("change",function(){state["sa"+s.c]=Number(r.value);save();saTotal();});
+  });
+ });
+ saTotal();
+}
+function saTotal(){var t=0;SA.forEach(function(s){if(typeof state["sa"+s.c]==="number")t+=state["sa"+s.c];});$("saTotal").textContent=t;return t;}
+
+/* ---------- CHECKS ---------- */
+var WRITE_IDS=["w_aim","w_s1","w_s2","w_s3","w_ev"];
+function words(s){s=(s||"").trim();return s?s.split(/\s+/).length:0;}
+function allText(){return WRITE_IDS.map(function(id){return state[id]||"";}).join("\n\n");}
+function sentences(t){return t.replace(/([.!?])\s+/g,"$1\n").split(/\n+/).filter(function(x){return x.trim();});}
+var SHINGLES=null;
+function norm(s){return s.toLowerCase().replace(/<[^>]+>/g," ").replace(/[^a-z0-9$% ]+/g," ").replace(/\s+/g," ").trim();}
+function buildShingles(){
+ SHINGLES={};CASE.resources.forEach(function(r){var w=norm(r.html).split(" ");for(var i=0;i+8<=w.length;i++)SHINGLES[w.slice(i,i+8).join(" ")]=r.n;});
+}
+function copied(t){
+ if(!SHINGLES)buildShingles();
+ var w=norm(t).split(" "),hits=0,last=-10;
+ for(var i=0;i+8<=w.length;i++){if(SHINGLES[w.slice(i,i+8).join(" ")]){if(i-last>=8)hits++;last=i;}}
+ return hits;
+}
+function resourcesCited(t){
+ var set={},m,re=/\bresources?\s*((?:[1-6](?:\s*(?:,|and|&|to)\s*)?)+)/gi;
+ while((m=re.exec(t))){var ds=m[1].match(/[1-6]/g)||[];
+  if(/to/.test(m[1])&&ds.length===2){for(var k=+ds[0];k<=+ds[1];k++)set[k]=1;}else ds.forEach(function(d){set[d]=1;});}
+ var re2=/\bR([1-6])\b/g;while((m=re2.exec(t)))set[m[1]]=1;
+ return Object.keys(set).map(Number).sort();
+}
+function runChecks(){
+ var t=allText(),out=[];
+ function add(crit,lvl,msg){out.push({c:crit,l:lvl,m:msg});}
+ var total=words(t);
+ if(total<30){add("","info","Start writing and the checks will appear here.");return out;}
+
+ /* A */
+ var cited=resourcesCited(t);
+ if(cited.length===6)add("A","ok","You name all six resources ("+cited.join(", ")+").");
+ else if(cited.length===5)add("A","ok","You name five resources ("+cited.join(", ")+"). The May 2024 markscheme put five at the top level, but using all six is safer. Missing: Resource "+missing(cited)+".");
+ else if(cited.length>=3)add("A","warn","You name "+cited.length+" resources ("+cited.join(", ")+"). Missing: Resource "+missing(cited)+". Each missing resource lowers criterion A.");
+ else add("A","bad",(cited.length?"You name only "+cited.length+" resource"+(cited.length>1?"s":"")+" ("+cited.join(", ")+").":"You do not name any resources.")+" Write \"Resource 2 shows...\" each time you use evidence.");
+ var cp=copied(t);
+ if(cp>0)add("A","bad","You copied "+cp+" passage"+(cp>1?"s":"")+" of eight or more words from the resources. Copying earns nothing: interpret the data and say what it means for your plan.");
+ if(cited.length&&!/\b(shows?|suggests?|means|because|so|therefore|indicates?|which is why|supports?)\b/i.test(t))add("A","warn","Say why each resource supports your action (for example \"Resource 3 shows... so SBC should...\").");
+
+ /* B */
+ var tf=TOOLS.filter(function(x){return x.re.test(t);});
+ var th=THEORIES.filter(function(x){return x[1].test(t);}).map(function(x){return x[0];});
+ if(!tf.length&&!th.length)add("B","bad","No tools or theories found. Apply at least one tool or theory to SBC's decision.");
+ else{
+  if(tf.length)add("B","ok","Tools found: "+tf.map(function(x){return x.k;}).join(", ")+".");
+  if(th.length)add("B","ok","Theories found: "+th.join(", ")+".");
+ }
+ var nonSit=tf.filter(function(x){return !x.sit;});
+ if(tf.some(function(x){return x.sit;})&&!nonSit.length)add("B","bad","SWOT and STEEPLE are situational tools. On their own they do not support a plan of action. Add a tool or theory that helps SBC decide or plan.");
+ else if(tf.some(function(x){return x.sit;}))add("B","info","A SWOT or STEEPLE only counts if your plan then goes beyond it. Do not just sort the stimulus into boxes.");
+ if(/break[\s-]?even/i.test(t))add("B","info","Break even analysis is short term. Make sure it supports a decision within the five year plan.");
+ var sents=sentences(t),unapplied=[];
+ tf.concat(THEORIES.filter(function(x){return x[1].test(t);}).map(function(x){return{k:x[0],re:x[1]};})).forEach(function(x){
+  var ss=sents.filter(function(s){return x.re.test(s);});
+  var applied=ss.some(function(s){return /\d/.test(s)||/\b(SBC|Ondra|Ministry|Halvora|ReBoot|Offer [AB]|Resource)/i.test(s);});
+  if(!applied)unapplied.push(x.k);
+ });
+ if(unapplied.length)add("B","warn","Named but not clearly applied: "+unapplied.join(", ")+". Put SBC's figures or names in the same sentence.");
+
+ /* C */
+ var areas=Object.keys(AREAS).filter(function(a){return AREAS[a].test(t);});
+ if(areas.length>=2)add("C","ok","Areas of the business covered: "+areas.join(", ")+".");
+ else add("C","bad","Evaluate the impact on at least two areas of the business (finance, human resources, operations, marketing).");
+ var toRe=/(trade[\s-]?offs?|at the expense of|at the cost of|in return for|in exchange for|give[sn]? up|giving up|sacrific|lose[sr]? out|forgo)/gi;
+ var to=(t.match(toRe)||[]).length;
+ if(to>=2)add("C","ok","You identify trade offs ("+to+" found). Check that each one shows what another area or stakeholder gives up.");
+ else if(to===1)add("C","warn","One trade off found. The top band weighs trade offs between areas of the business. Add another.");
+ else add("C","bad","No trade offs found. A trade off shows what one area or stakeholder gives up so another can gain (for example members' control for extra capacity).");
+ var bal=(t.match(/\b(however|although|whereas|on the other hand|but|risk|unless|depends?)\b/gi)||[]).length;
+ if(bal<2)add("C","warn","Little balance found. Weigh the risks of your plan, not only its benefits.");
+ var st=STAKE.filter(function(x){return x[1].test(t);}).map(function(x){return x[0];});
+ if(st.length>=3)add("C","ok","Stakeholders considered: "+st.join(", ")+".");
+ else add("C","warn","Only "+st.length+" stakeholder group"+(st.length===1?"":"s")+" considered. Who else is affected by your plan?");
+ if(/(more (information|data|research)|reliab|limitations? of (the )?(stimulus|resources?|data|case))/i.test(t))add("C","bad","Questioning the stimulus or asking for more information is not a trade off and earns nothing in Paper 3. Use these words on evaluating your plan instead.");
+
+ /* D */
+ var st1=words(state.w_s1),st2=words(state.w_s2),st3=words(state.w_s3);
+ var filled=[st1,st2,st3].filter(function(n){return n>=25;}).length;
+ if(filled===3)add("D","ok","All three stages are developed.");
+ else add("D","warn",(3-filled)+" stage"+(3-filled>1?"s are":" is")+" thin (under 25 words). A plan needs each stage developed.");
+ if(words(state.w_aim)<8)add("D","warn","Open with a clear aim that links SBC's mission to financial sustainability.");
+ else if(!/(mission|social|famil|trainee|child)/i.test(state.w_aim||"")||!/(financ|surplus|sustainab|deficit|profit|cost)/i.test(state.w_aim||""))add("D","warn","Your aim should cover both the social mission and financial sustainability.");
+ else add("D","ok","Your aim covers the mission and financial sustainability.");
+ if(!/\b(first|then|once|after|before|next|by (the end of )?year|this allows|this means|building on)\b/i.test(t))add("D","warn","Show how each stage depends on the one before (\"Once certification is in place, SBC can...\").");
+ if(/\b(in conclusion|to conclude|in summary|to summari[sz]e)\b/i.test(t))add("D","info","A closing summary is not needed in Paper 3. That time is better spent on evaluation.");
+
+ /* critical reading, case specific */
+ var tender=/(ministry|tender|offer a\b|12[ ,]?000)/i.test(t),ondra=/(ondra|offer b\b)/i.test(t);
+ if(tender&&!/(capacit|5[ ,]?000|second shift|9[ ,]?000|shift)/i.test(t))add("A","bad","Critical reading: you use the Ministry tender, but SBC can refurbish only 5 000 laptops a year (Resource 2). How would it supply 12 000?");
+ if(tender&&!/certif/i.test(t))add("A","warn","Critical reading: the tender requires a data destruction certificate (Resources 4 and 5). Where does that fit in your sequence?");
+ if(tender&&!/(150|fixed price|cost of sales|per laptop)/i.test(t))add("A","warn","Critical reading: check the tender's fixed price of $150 against SBC's costs (Resource 2).");
+ if(ondra&&!/(brand|exclusiv|ondra renew|other retailer)/i.test(t))add("A","warn","Critical reading: Offer B has conditions (the Ondra Renew brand, no other retailers for five years). What do they mean for SBC's mission?");
+ if(!tender&&!ondra)add("A","info","Your plan does not use either offer in Resource 5. That is allowed, but say why you rejected them.");
+ if(/(leas|donat|supply of laptops)/i.test(t)===false)add("A","warn","Resource 6 shows donations are likely to keep falling as businesses lease laptops. How does your plan secure enough laptops?");
+
+ add("","info","Words written: "+total+". Quality matters more than length.");
+ return out;
+}
+function missing(c){var m=[];for(var i=1;i<=6;i++)if(c.indexOf(i)<0)m.push(i);return m.join(", ");}
+function renderChecks(el){
+ var res=runChecks(),order={bad:0,warn:1,ok:2,info:3},h="";
+ ["A","B","C","D",""].forEach(function(c){
+  var g=res.filter(function(x){return x.c===c;}).sort(function(a,b){return order[a.l]-order[b.l];});
+  g.forEach(function(x){h+="<div class='chk'><span class='dot d-"+x.l+"'></span><div>"+(x.c?"<span class='crit c"+x.c+"'>"+x.c+"</span>":"")+esc(x.m)+"</div></div>";});
+ });
+ el.innerHTML=h;return res;
+}
+function refresh(){
+ WRITE_IDS.forEach(function(id){var w=document.querySelector("[data-wc='"+id+"']");if(w)w.textContent=words(state[id])+" words";});
+ $("totalWords").textContent=words(allText());
+ renderChecks($("liveChecks"));renderChecks($("finalChecks"));
+}
+
+/* ---------- EXPORT ---------- */
+function report(){
+ var L=[],lab={w_aim:"Opening aim",w_s1:"Stage 1: Year 1",w_s2:"Stage 2: Years 2 and 3",w_s3:"Stage 3: Years 4 and 5",w_ev:"Impact and trade offs"};
+ L.push("THE PLAN OF ACTION BUILDER (free sample) · Second Byte Cooperative (SBC)");
+ L.push("Question 3: recommend a possible plan of action for SBC over the next five years. [17]");
+ L.push("");L.push("MY AIM (planning): "+(state.aimPlan||""));L.push("");
+ WRITE_IDS.forEach(function(id){L.push(lab[id].toUpperCase());L.push(state[id]||"");L.push("");});
+ L.push("Total words: "+words(allText()));L.push("");L.push("CHECKS");
+ runChecks().forEach(function(x){L.push("["+({ok:"found",warn:"look again",bad:"fix",info:"note"}[x.l])+"] "+(x.c?"Criterion "+x.c+": ":"")+x.m);});
+ L.push("");L.push("SELF ASSESSMENT");
+ SA.forEach(function(s){L.push("Criterion "+s.c+" ("+s.name+"): "+(typeof state["sa"+s.c]==="number"?state["sa"+s.c]:"not chosen")+" / "+s.max);});
+ L.push("Total: "+saTotal()+" / 17");L.push("");
+ L.push("Self check, not an official mark: your teacher's mark is final.");
+ L.push("© CriteriaHub 2026. CriteriaHub has been developed independently from and is not endorsed by the International Baccalaureate.");
+ return L.join("\n");
+}
+
+/* ---------- WIRING ---------- */
+function show(p){
+ document.querySelectorAll(".panel").forEach(function(x){x.classList.toggle("on",x.id===p);});
+ document.querySelectorAll("#nav button").forEach(function(b){b.classList.toggle("on",b.getAttribute("data-p")===p);});
+ state._p=p;save();window.scrollTo(0,0);
+}
+function init(){
+ load();renderCase();renderPlan();renderTools();renderSA();
+ document.querySelectorAll("#nav button").forEach(function(b){b.addEventListener("click",function(){show(b.getAttribute("data-p"));});});
+ document.querySelectorAll("[data-go]").forEach(function(b){b.addEventListener("click",function(){show(b.getAttribute("data-go"));});});
+ document.querySelectorAll("[data-save]").forEach(function(el){
+  if(state[el.id]!=null)el.value=state[el.id];
+  var tm;el.addEventListener("input",function(){state[el.id]=el.value;clearTimeout(tm);tm=setTimeout(function(){save();if(el.hasAttribute("data-write"))refresh();},250);});
+ });
+ $("btnCopy").addEventListener("click",function(){
+  var txt=report();
+  function fallback(){var ta=document.createElement("textarea");ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");toast("Copied.");}catch(e){toast("Copy failed. Use Download instead.");}document.body.removeChild(ta);}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){toast("Copied.");},fallback);else fallback();
+ });
+ $("btnDownload").addEventListener("click",function(){
+  try{var b=new Blob([report()],{type:"text/plain;charset=utf-8"}),a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="SBC plan of action.txt";document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}catch(e){toast("Download is blocked here. Use Copy instead.");}
+ });
+ $("btnPrint").addEventListener("click",function(){window.print();});
+ $("btnClear").addEventListener("click",function(){$("modal").classList.add("on");});
+ $("mNo").addEventListener("click",function(){$("modal").classList.remove("on");});
+ $("mYes").addEventListener("click",function(){state={};try{localStorage.removeItem(KEY);}catch(e){}
+  document.querySelectorAll("[data-save]").forEach(function(el){el.value="";});
+  document.querySelectorAll("input[type=checkbox],input[type=radio]").forEach(function(el){el.checked=false;});
+  $("modal").classList.remove("on");saTotal();refresh();toast("Cleared.");});
+ refresh();
+ if(state._p&&$(state._p))show(state._p);
+}
+init();
+})();
+</script>
+</body>
+</html>

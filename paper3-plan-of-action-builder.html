@@ -475,10 +475,10 @@ function copied(t){
  return hits;
 }
 function resourcesCited(t){
- var set={},m,re=/\bresources?\s*((?:[1-6](?:\s*(?:,|and|&|to)\s*)?)+)/gi;
+ var set={},m,re=/\b(?:resources?|res)\.?\s*((?:[1-6](?:\s*(?:,|and|&|to)\s*)?)+)/gi;
  while((m=re.exec(t))){var ds=m[1].match(/[1-6]/g)||[];
   if(/to/.test(m[1])&&ds.length===2){for(var k=+ds[0];k<=+ds[1];k++)set[k]=1;}else ds.forEach(function(d){set[d]=1;});}
- var re2=/\bR([1-6])\b/g;while((m=re2.exec(t)))set[m[1]]=1;
+ var re2=/\bR\.?\s?([1-6])\b/gi;while((m=re2.exec(t)))set[m[1]]=1;
  return Object.keys(set).map(Number).sort();
 }
 function runChecks(){

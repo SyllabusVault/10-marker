@@ -343,7 +343,7 @@ var TOOLS=[
  {k:"Decision trees",re:/\bdecision tree/i,note:"Compare Offer A, Offer B and doing neither, using SBC's figures."},
  {k:"Descriptive statistics",re:/\b(descriptive statistics|median|quartiles?|standard deviation|the mean|mean average)\b/i,note:"Use the trends in Resources 2 and 3 as evidence."},
  {k:"Circular business models",re:/\b(circular (business|supply)? ?models?|resource recovery|product life extension|sharing model|product service system)/i,note:"SBC is a product life extension model. How does Resource 6 change its supply?"},
- {k:"Force field analysis",re:/\bforce ?field/i,note:"Weigh driving and restraining forces for your plan, taken from the resources."},
+ {k:"Force field analysis",re:/\bforce ?field/i,note:"Needs a weighting for each driving and restraining force, justified from the resources. Without weightings it is not an appropriate force field analysis and earns only partial credit (May 2025 markscheme)."},
  {k:"Gantt chart",re:/\bgantt\b/i,note:"Sequence the actions over five years. Strong support for criterion D."},
  {k:"Hofstede's cultural dimensions",re:/\bhofstede/i,note:"Rarely relevant to SBC, which works in one country."},
  {k:"Porter's generic strategies",re:/\bporter/i,note:"Cost leadership or differentiation against ReBoot Tessara?"},
@@ -410,9 +410,9 @@ var SA=[
  {c:"A",name:"Use of resources",max:4,levels:[
   [0,"No use of the resources."],
   [1,"I refer to the resources very little, or the references do not support my plan."],
-  [2,"I refer to some resources (around three), but only on the surface."],
-  [3,"I use most of the resources (around four) to support my plan."],
-  [4,"I use all the resources (at least five) and each one clearly supports an action in my plan."]]},
+  [2,"I refer to some of the resources, but only on the surface."],
+  [3,"I use most of the resources to support my plan."],
+  [4,"I use all the resources, or all but one, and each one clearly supports an action in my plan."]]},
  {c:"B",name:"Tools and theories",max:4,levels:[
   [0,"No tools or theories."],
   [1,"I name a tool or theory but barely apply it."],
@@ -490,7 +490,7 @@ function runChecks(){
  /* A */
  var cited=resourcesCited(t);
  if(cited.length===6)add("A","ok","You name all six resources ("+cited.join(", ")+").");
- else if(cited.length===5)add("A","ok","You name five resources ("+cited.join(", ")+"). The May 2024 markscheme put five at the top level, but using all six is safer. Missing: Resource "+missing(cited)+".");
+ else if(cited.length===5)add("A","ok","You name five of the six resources ("+cited.join(", ")+"). The top level needs all, or all but one, of the resources, and the exact number depends on the paper. Use all six to be safe. Missing: Resource "+missing(cited)+".");
  else if(cited.length>=3)add("A","warn","You name "+cited.length+" resources ("+cited.join(", ")+"). Missing: Resource "+missing(cited)+". Each missing resource lowers criterion A.");
  else add("A","bad",(cited.length?"You name only "+cited.length+" resource"+(cited.length>1?"s":"")+" ("+cited.join(", ")+").":"You do not name any resources.")+" Write \"Resource 2 shows...\" each time you use evidence.");
  var cp=copied(t);
@@ -508,6 +508,7 @@ function runChecks(){
  var nonSit=tf.filter(function(x){return !x.sit;});
  if(tf.some(function(x){return x.sit;})&&!nonSit.length)add("B","bad","SWOT and STEEPLE are situational tools. On their own they do not support a plan of action. Add a tool or theory that helps SBC decide or plan.");
  else if(tf.some(function(x){return x.sit;}))add("B","info","A SWOT or STEEPLE only counts if your plan then goes beyond it. Do not just sort the stimulus into boxes.");
+ if(/\bforce ?field/i.test(t)&&!/(weight|scor|\b\d ?\/ ?(5|10)\b|out of (5|10)|\(\s*[+-]?\d\s*\))/i.test(t))add("B","warn","Force field analysis needs a weighting for each force, justified from the resources. Without weightings it is not an appropriate force field analysis and earns only partial credit (May 2025 markscheme).");
  if(/break[\s-]?even/i.test(t))add("B","info","Break even analysis is short term. Make sure it supports a decision within the five year plan.");
  var sents=sentences(t),unapplied=[];
  tf.concat(THEORIES.filter(function(x){return x[1].test(t);}).map(function(x){return{k:x[0],re:x[1]};})).forEach(function(x){
